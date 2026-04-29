@@ -1,6 +1,4 @@
-def main():
-    print("Hello from hng-insighta-cli!")
-
+from insighta_cli.app import run
 
 if __name__ == "__main__":
-    main()
+    run()
